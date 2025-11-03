@@ -41,7 +41,7 @@ Bu proje, Java'da çoklu thread ve semaphore kullanarak uçak koltuk rezervasyon
 
 ## 📸 Konsol Çıktısı
 
-![Konsol Çıktısı](screenshot/console.png)
+![Konsol Çıktısı](screenshots/console.png)
 
 > Görselde senkronize çalışan Reader ve Writer thread’lerinin çıktısı yer almaktadır.
 
@@ -55,7 +55,7 @@ Bu proje, Java'da çoklu thread ve semaphore kullanarak uçak koltuk rezervasyon
   └── QueryReservation.java         # Koltuk sorgulama işlemi (Reader)
   └── MakeReservation.java          # Rezervasyon işlemi (Writer)
   └── CancelReservation.java        # Rezervasyon iptali (Writer)
-/screenshot
+/screenshots
   └── console.png
 README.md
 LICENSE
